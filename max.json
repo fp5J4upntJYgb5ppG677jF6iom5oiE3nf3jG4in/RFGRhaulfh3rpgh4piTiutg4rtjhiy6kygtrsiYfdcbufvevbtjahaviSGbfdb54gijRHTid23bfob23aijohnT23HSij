@@ -13,6 +13,8 @@
     "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=maher",
     "force_update": false,
     "publish_app": true,
+    "time_app": "2026-12-15",
+    "what_is_app": "new_app",
     "website_active": ["webMain", "webApp", "webQuranMP3"]
   },
 
@@ -29,6 +31,8 @@
     "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=mohammad_hamdani",
     "force_update": true,
     "publish_app": true,
+    "time_app": "2027-1-15",
+    "what_is_app": "new_update",
     "website_active": ["webMain", "webApp"]
   },
 
@@ -45,6 +49,8 @@
     "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=saad_ghamdi",
     "force_update": true,
     "publish_app": false,
+    "time_app": "2027-2-15",
+    "what_is_app": "coming_app",
     "website_active": ["webMain", "webApp", "webQuranMP3"]
   },
 
@@ -61,6 +67,8 @@
     "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=saad_ghamdi",
     "force_update": true,
     "publish_app": true,
+    "time_app": "2025-1-15",
+    "what_is_app": "new_update",
     "website_active": ["webMain", "webApp", "webQuranMP3"]
   }
 }
