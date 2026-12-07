@@ -70,5 +70,23 @@
     "time_app": "2025-1-15",
     "what_is_app": "new_update",
     "website_active": ["webMain", "webApp", "webQuranMP3"]
+  },
+
+  "saad_al_gamffd6i": {
+    "id": 6,
+    "name_ar": "سعد الغام6دي بدون نت",
+    "name_en": "Saad Al 6Ghamdi Quran",
+    "new_version": "1.0.0",
+    "type": "quran_audio",
+    "desc_ar": "تطبيق القرآن الكريم كاملاً بصوت الشيخ سعد الغامدي بجودة صوت عالية وواض6حة بدون إنترنت.",
+    "desc_en": "Listen to the complete Holy Quran recited by Sheikh Saad Al Ghamdi in premium, crystal-clear audio quality without internet.",
+    "link_download_app": "https://d.apkpure.com/b/APK/com.app.mr.r.saad_ghamdi?version=latest",
+    "link_icon_app": "https://image.winudf.com/v2/image1/ZGV2X2ltYWdlXzk1NzUxMTBfMjIyNjM2XzIwMjYwODA1MTk1MjIzNjU5/icon.png?w=150&fakeurl=1",
+    "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=saad_ghamdi",
+    "force_update": true,
+    "publish_app": true,
+    "time_app": "2025-1-15",
+    "what_is_app": "new_update",
+    "website_active": ["webMain", "webApp", "webQuranMP3"]
   }
 }
