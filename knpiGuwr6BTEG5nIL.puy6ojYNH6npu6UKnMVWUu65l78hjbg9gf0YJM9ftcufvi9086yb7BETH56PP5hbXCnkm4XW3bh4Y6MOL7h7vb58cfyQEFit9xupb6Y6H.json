@@ -44,6 +44,8 @@
     "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=mohammad_hamdani",
     "force_update": true,
     "publish_app": true,
+        "time_app": "2026-01-01",
+    "what_is_app": "update_app",
     "website_active": ["webMain", "webApp", "webQuranMP3"]
   },
   "saad_al_gamdi": {
