@@ -117,7 +117,7 @@
     "type": "app",
     "desc_ar": "تطبيق لتحويل الصوت إلى نصوص مكتوبة بدقة عالية مع دعم للغات متعددة واستخدام تقنيات الذكاء الاصطناعي.",
     "desc_en": "Convert voice notes and speeches into written text accurately with machine learning models supporting multiple languages.",
-    "link_download_app": "https://d.apkpure.com/b/APK/com.mr.r.json_editor?version=latest",
+    "link_download_app": "https://d.apkpure.com/b/APK/com.mr.r.voice_to_text?version=latest",
     "link_icon_app": "https://image.winudf.com/v2/image1/ZGV2X2ltYWdlXzk1NzUxMTBfMjIyNjM2XzIwMjUxMTE1MTcyNjQxMjU5?w=750",
     "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=speech_to_text",
     "force_update": true,
