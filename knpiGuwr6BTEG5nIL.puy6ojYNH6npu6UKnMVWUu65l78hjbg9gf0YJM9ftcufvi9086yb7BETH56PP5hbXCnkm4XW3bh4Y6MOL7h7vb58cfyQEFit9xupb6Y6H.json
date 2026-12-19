@@ -135,7 +135,7 @@
     "desc_en": "A developer utility application to view, edit, format, and validate JSON structures on the go with tree and code views.",
     "link_download_app": "https://d.apkpure.com/b/APK/com.mr.r.json_editor?version=latest",
     "link_icon_app": "https://image.winudf.com/v2/image1/ZGV2X2ltYWdlXzk1NzUxMTBfMjIyNjM2XzIwMjUxMjIzMjA1MTIzMDAx?w=750",
-    "link_page_app": "http://mrrapp.vercel.app/we_ap_pub/app.html?app=json_editor",
+    "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=json_editor",
     "force_update": true,
     "publish_app": true,
 
