@@ -34,3 +34,133 @@
     ],
     "id": 2,
     "name_ar": "تطبيق بتحديث جديد",
+    "name_en": "App With New Update",
+    "new_version": "1.2.0",
+    "what_is_app": "new_update",
+    "time_app": "2027-01-15"
+  },
+  "test_coming_soon": {
+    "type": "quran_audio",
+    "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق.",
+    "desc_en": "Sample data for testing application display states.",
+    "link_download_app": "https://example.com/download",
+    "link_icon_app": "https://example.com/icon.png",
+    "link_page_app": "https://example.com/app",
+    "force_update": false,
+    "publish_app": false,
+    "website_active": [
+      "webMain",
+      "webApp",
+      "webQuranMP3"
+    ],
+    "id": 3,
+    "name_ar": "تطبيق قريباً",
+    "name_en": "Coming Soon App",
+    "new_version": "0.9.0",
+    "what_is_app": "new_app",
+    "time_app": "2027-01-15"
+  },
+  "test_future_date": {
+    "type": "quran_audio",
+    "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق.",
+    "desc_en": "Sample data for testing application display states.",
+    "link_download_app": "https://example.com/download",
+    "link_icon_app": "https://example.com/icon.png",
+    "link_page_app": "https://example.com/app",
+    "force_update": false,
+    "publish_app": true,
+    "website_active": [
+      "webMain",
+      "webApp",
+      "webQuranMP3"
+    ],
+    "id": 4,
+    "name_ar": "تطبيق بتاريخ مستقبلي",
+    "name_en": "Future Date App",
+    "new_version": "1.1.0",
+    "what_is_app": "new_update",
+    "time_app": "2027-12-31"
+  },
+  "test_expired_date": {
+    "type": "quran_audio",
+    "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق.",
+    "desc_en": "Sample data for testing application display states.",
+    "link_download_app": "https://example.com/download",
+    "link_icon_app": "https://example.com/icon.png",
+    "link_page_app": "https://example.com/app",
+    "force_update": false,
+    "publish_app": true,
+    "website_active": [
+      "webMain",
+      "webApp",
+      "webQuranMP3"
+    ],
+    "id": 5,
+    "name_ar": "تطبيق بتاريخ منتهٍ",
+    "name_en": "Expired Date App",
+    "new_version": "1.0.1",
+    "what_is_app": "new_update",
+    "time_app": "2025-01-15"
+  },
+  "test_invalid_date": {
+    "type": "quran_audio",
+    "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق.",
+    "desc_en": "Sample data for testing application display states.",
+    "link_download_app": "https://example.com/download",
+    "link_icon_app": "https://example.com/icon.png",
+    "link_page_app": "https://example.com/app",
+    "force_update": false,
+    "publish_app": true,
+    "website_active": [
+      "webMain",
+      "webApp",
+      "webQuranMP3"
+    ],
+    "id": 6,
+    "name_ar": "تطبيق بتاريخ غير صالح",
+    "name_en": "Invalid Date App",
+    "new_version": "1.0.0",
+    "what_is_app": "new_update",
+    "time_app": "2026-198-15"
+  },
+  "test_missing_fields": {
+    "type": "quran_audio",
+    "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق.",
+    "desc_en": "Sample data for testing application display states.",
+    "link_download_app": "https://example.com/download",
+    "link_icon_app": "https://example.com/icon.png",
+    "link_page_app": "https://example.com/app",
+    "force_update": false,
+    "publish_app": true,
+    "website_active": [
+      "webMain",
+      "webApp",
+      "webQuranMP3"
+    ],
+    "id": 7,
+    "name_ar": "تطبيق بحقول اختيارية مفقودة",
+    "name_en": "App With Missing Optional Fields",
+    "new_version": "1.0.0"
+  },
+  "test_other_status": {
+    "type": "quran_audio",
+    "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق.",
+    "desc_en": "Sample data for testing application display states.",
+    "link_download_app": "https://example.com/download",
+    "link_icon_app": "https://example.com/icon.png",
+    "link_page_app": "https://example.com/app",
+    "force_update": false,
+    "publish_app": true,
+    "website_active": [
+      "webMain",
+      "webApp",
+      "webQuranMP3"
+    ],
+    "id": 8,
+    "name_ar": "تطبيق بحالة أخرى",
+    "name_en": "App With Another Status",
+    "new_version": "1.0.0",
+    "what_is_app": "maintenance",
+    "time_app": "2027-03-01"
+  }
+}
