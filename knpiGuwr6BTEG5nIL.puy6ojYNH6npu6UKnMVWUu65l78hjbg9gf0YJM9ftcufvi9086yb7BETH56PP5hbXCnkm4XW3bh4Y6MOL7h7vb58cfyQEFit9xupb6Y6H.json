@@ -14,7 +14,7 @@
     "force_update": true,
     "publish_app": true,
         "time_app": "2027-01-01",
-    "what_is_app": "update_app",
+    "what_is_app": "new_update",
     "website_active": ["webMain", "webApp", "webQuranMP3"]
   },
   "maher_al_malq": {
