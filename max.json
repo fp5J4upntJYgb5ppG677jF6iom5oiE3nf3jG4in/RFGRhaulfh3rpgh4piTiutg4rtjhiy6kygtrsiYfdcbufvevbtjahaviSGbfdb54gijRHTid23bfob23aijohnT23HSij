@@ -163,5 +163,26 @@
     "new_version": "1.0.0",
     "what_is_app": "maintenance",
     "time_app": "2027-03-01"
+  },
+  
+  "test_other_not_activity": {
+    "type": "quran_audio",
+    "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق غير صالح.",
+    "desc_en": "Sample data for testing application display states not activity.",
+    "link_download_app": "https://example.com/download",
+    "link_icon_app": "https://example.com/icon.png",
+    "link_page_app": "https://example.com/app",
+    "force_update": false,
+    "publish_app": true,
+    "website_active": [
+      "webMain", 
+      "webQuranMP3"
+    ],
+    "id": 8,
+    "name_ar": "تطبيق بحالة أخرى",
+    "name_en": "App With Another Status",
+    "new_version": "1.0.0",
+    "what_is_app": "maintenance",
+    "time_app": "2027-03-01"
   }
 }
