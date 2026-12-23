@@ -55,7 +55,7 @@
     "id": 7,
     "name_ar": "ماهر المعيقلي المصحف المجود",
     "name_en": "Maher Al-Muaiqly Almusshaf Al Mojawwad",
-    "new_version": "1.0",
+    "new_version": "1.1",
     "type": "quran_audio",
     "desc_ar": "الاستماع الكامل للقرآن الكريم بصوت القارئ الشيخ ماهر المعيقلي بجودة صوت عالية وواضحة وبدون اتصال بالإنترنت.",
     "desc_en": "Listen to the complete Holy Quran recited by Sheikh Maher Al-Muaiqly in premium, crystal-clear audio quality without internet.",
@@ -64,8 +64,8 @@
     "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=maher2_al_malq",
     "force_update": true,
     "publish_app": true,
-        "time_app": "2024-01-01",
-    "what_is_app": "new_app",
+    "time_app": "2027-01-23",
+    "what_is_app": "new_update",
     "website_active": ["webMain", "webApp", "webQuranMP3"]
   },
   "ahmed_al_ajmi": {
@@ -81,7 +81,7 @@
     "link_page_app": "https://mrrapp.vercel.app/we_ap_pub/app.html?app=ahmed_al_ajmi",
     "force_update": true,
     "publish_app": true,
-        "time_app": "2024-01-01",
+    "time_app": "2024-01-01",
     "what_is_app": "new_app",
     "website_active": ["webMain", "webApp", "webQuranMP3"]
   },
