@@ -1,24 +1,6 @@
 {
   
-  "test_published": {
-    "type": "quran_audio",
-    "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق.",
-    "desc_en": "Sample data for testing application display states.",
-    "link_download_app": "https://example.com/download",
-    "link_icon_app": "https://example.com/icon.png",
-    "link_page_app": "https://example.com/app",
-    "force_update": false,
-    "publish_app": true,
-    "website_active": [
-      "webMain",
-      "webApp",
-      "webQuranMP3"
-    ],
-    "id": 1,
-    "name_ar": "تطبيق منشور",
-    "name_en": "Published App",
-    "new_version": "1.0.0"
-  },
+ 
   "test_new_update": {
     "type": "quran_audio",
     "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق.",
@@ -184,5 +166,23 @@
     "new_version": "1.0.0",
     "what_is_app": "maintenance",
     "time_app": "2027-03-01"
+  }, "test_published": {
+    "type": "quran_audio",
+    "desc_ar": "بيانات تجريبية لاختبار حالة عرض التطبيق.",
+    "desc_en": "Sample data for testing application display states.",
+    "link_download_app": "https://example.com/download",
+    "link_icon_app": "https://example.com/icon.png",
+    "link_page_app": "https://example.com/app",
+    "force_update": false,
+    "publish_app": true,
+    "website_active": [
+      "webMain",
+      "webApp",
+      "webQuranMP3"
+    ],
+    "id": 1,
+    "name_ar": "تطبيق منشور",
+    "name_en": "Published App",
+    "new_version": "1.0.0"
   }
 }
